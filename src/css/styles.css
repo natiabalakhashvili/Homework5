@@ -1,0 +1,260 @@
+@import url("./fonts.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul, ol {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+}
+
+body {
+    font-family: 'Noto Sans Georgian', sans-serif;
+    color: #707070;
+    background-color: #FFFFFF;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.header {
+    padding: 35px 0;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-text {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: -2px;
+    color: #000000;
+    display: inline-block;
+    line-height: 1;
+}
+
+.logo-o {
+    font-style: italic;
+    font-size: 32px;
+}
+
+.logo-white {
+    color: #FFFFFF;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-link {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 20px;
+    color: #707070;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+    opacity: 0.7;
+}
+
+.search-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero {
+    margin-bottom: 138px;
+}
+
+.hero-image-wrapper {
+    width: 100%;
+    height: 540px;
+    overflow: hidden;
+    background-color: #111111;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.articles-section {
+    margin-bottom: 55px;
+}
+
+.section-title {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 40px;
+    font-weight: 100;
+    color: #707070;
+    margin-bottom: 45px;
+}
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background-color: #111111;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.card-content {
+    padding: 25px 25px 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 30px;
+    font-weight: 100;
+    color: #707070;
+    margin-bottom: 18px;
+}
+
+.card-text {
+    font-size: 15px;
+    color: #707070;
+    line-height: 1.5;
+    margin-bottom: 35px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-footer {
+    margin-top: auto;
+    text-align: right;
+}
+
+.card-more {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 20px;
+    color: #707070;
+}
+
+.card-more:hover {
+    text-decoration: underline;
+}
+
+.load-more-wrapper {
+    text-align: center;
+    margin-top: 56px;
+}
+
+.load-more-btn {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 30px;
+    color: #707070;
+    display: inline-block;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.load-more-btn:hover {
+    border-bottom-color: #707070;
+}
+
+.footer {
+    background-color: #2E2E2E;
+    color: #F2F2F2;
+    padding: 70px 0;
+    margin-top: 100px;
+}
+
+.footer-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-heading {
+    font-family: 'archyedt-bold', 'Noto Sans Georgian', sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: #F2F2F2;
+    margin-bottom: 8px;
+}
+
+.footer-text {
+    font-size: 13px;
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 18px;
+}
+
+.social-link {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    color: #2E2E2E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+}
